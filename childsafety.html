@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Child Safety Standards — ATL Crime Dashboard</title>
+<meta name="description" content="Standards against child sexual abuse and exploitation (CSAE) for the ATL Crime Dashboard app and the Atlanta Crime Data live dashboard.">
+<meta name="robots" content="index, follow">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5f6368;
+    --rule: #e3e3e6;
+    --accent: #0a63c9;
+    --card: #f6f7f9;
+    --warn-bg: #fff6f5;
+    --warn-rule: #f0c8c2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --fg: #e9eaec;
+      --muted: #a2a6ad;
+      --rule: #2c2f35;
+      --accent: #6fa8ff;
+      --card: #1e2126;
+      --warn-bg: #2a1e1d;
+      --warn-rule: #5a3a36;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 .6rem;
+    padding-top: 1.5rem; border-top: 1px solid var(--rule);
+    letter-spacing: -.01em;
+  }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); }
+  .callout {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin: 1.5rem 0;
+  }
+  .callout p:last-child { margin: 0; }
+  .callout.urgent {
+    background: var(--warn-bg);
+    border-color: var(--warn-rule);
+  }
+  dl.meta {
+    margin: 1.5rem 0; padding: 0;
+    display: grid; grid-template-columns: max-content 1fr;
+    gap: .45rem 1.25rem;
+    font-size: .95rem;
+  }
+  dl.meta dt { color: var(--muted); }
+  dl.meta dd { margin: 0; }
+  strong { font-weight: 650; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .875rem;
+  }
+  @media (max-width: 32rem) {
+    dl.meta { grid-template-columns: 1fr; gap: .1rem; }
+    dl.meta dd { margin-bottom: .7rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Child Safety Standards</h1>
+  <p class="updated">ATL Crime Dashboard &middot; Standards against child sexual abuse and
+  exploitation (CSAE) &middot; Effective 30 August 2026</p>
+
+  <div class="callout">
+    <p><strong>ATL Crime Dashboard has zero tolerance for child sexual abuse and
+    exploitation.</strong> Child sexual abuse material (CSAM) and any content or conduct
+    that sexually exploits, abuses, or endangers a child is absolutely prohibited in
+    connection with this application and this website. Reports are acted on promptly and
+    referred to the National Center for Missing &amp; Exploited Children (NCMEC) and to law
+    enforcement as required by law.</p>
+  </div>
+
+  <p>This document is the published statement of standards against CSAE for the products
+  listed below, and is provided in accordance with Google Play&rsquo;s
+  <a href="https://support.google.com/googleplay/android-developer/answer/14747720">Child
+  Safety Standards policy</a>. It applies whether or not any child actually uses these
+  products, and regardless of any age rating or age gate.</p>
+
+  <h2>1. Products covered</h2>
+  <dl class="meta">
+    <dt>Application</dt>
+    <dd>ATL Crime Dashboard (also listed as &ldquo;Atlanta Crime Dashboard&rdquo;)</dd>
+    <dt>Android package</dt>
+    <dd>com.atlcrime.app</dd>
+    <dt>Web dashboard</dt>
+    <dd><a href="https://fotocellar.github.io/atl-crime-live-dashboard-/">https://fotocellar.github.io/atl-crime-live-dashboard-/</a></dd>
+    <dt>Platforms</dt>
+    <dd>Android, iOS, and the web dashboard above</dd>
+    <dt>Developer</dt>
+    <dd>ATL Crime Dashboard (independent developer)</dd>
+  </dl>
+
+  <h2>2. What CSAE means</h2>
+  <p>Consistent with Google&rsquo;s definition, <strong>CSAE</strong> refers to child sexual
+  abuse and exploitation: content or behavior that sexually exploits, abuses, or endangers
+  children. For the purposes of these standards, a child is any person under 18 years of
+  age. CSAE includes, without limitation:</p>
+  <ul>
+    <li><strong>Child sexual abuse material (CSAM)</strong> &mdash; any visual depiction of
+        sexually explicit conduct involving a child, and any content that appears to depict
+        such conduct, including computer-generated, edited, or AI-generated depictions.</li>
+    <li><strong>Sexualization of a minor</strong> &mdash; text, imagery, audio, or other
+        content that presents a child in a manner intended to elicit sexual gratification,
+        including &ldquo;fictional&rdquo; or stylized depictions.</li>
+    <li><strong>Grooming</strong> &mdash; befriending or building a relationship with a child
+        in order to sexually abuse or exploit them.</li>
+    <li><strong>Sextortion</strong> &mdash; threatening or blackmailing a child using real or
+        claimed intimate imagery of them.</li>
+    <li><strong>Trafficking of a child</strong> &mdash; advertising, recruiting, transporting,
+        or otherwise facilitating a child for sexual exploitation.</li>
+    <li><strong>Sexual solicitation or extortion</strong> of a child, and any attempt to
+        arrange or normalize sexual contact with a child.</li>
+    <li><strong>Minor-attracted advocacy</strong> &mdash; content that promotes, normalizes,
+        or seeks support for sexual interest in children.</li>
+  </ul>
+
+  <h2>3. Prohibited conduct</h2>
+  <p>The following are prohibited without exception in connection with ATL Crime Dashboard
+  and its website, including in any message sent to us, any feedback or report submitted to
+  us, and any communication with the developer:</p>
+  <ul>
+    <li>Creating, possessing, requesting, sharing, linking to, or distributing CSAM or any
+        other CSAE content.</li>
+    <li>Using the app, the website, or any contact channel we operate to groom, solicit,
+        sexualize, extort, threaten, or endanger a child.</li>
+    <li>Using the app, the website, or any contact channel we operate to facilitate, arrange,
+        advertise, or promote the sexual abuse, exploitation, or trafficking of a child.</li>
+    <li>Attempting to circumvent these standards, or assisting anyone else in doing so.</li>
+  </ul>
+  <p>Violation results in immediate termination of access to any service we control,
+  preservation of the relevant records, and referral to NCMEC and to law enforcement.</p>
+
+  <h2>4. How the app is designed to reduce CSAE risk</h2>
+  <p>ATL Crime Dashboard is a read-only public-records viewer. Its design removes the
+  features through which CSAE most commonly occurs:</p>
+  <ul>
+    <li><strong>No user accounts.</strong> There is no sign-up, no login, and no user
+        profiles.</li>
+    <li><strong>No user-generated content.</strong> Users cannot post, publish, or store
+        content of any kind in the app or on the website.</li>
+    <li><strong>No uploads.</strong> There is no image, video, audio, or file upload
+        capability.</li>
+    <li><strong>No messaging.</strong> There is no chat, direct messaging, commenting,
+        anonymous or random pairing, live streaming, or any other user-to-user
+        communication.</li>
+    <li><strong>No social discovery.</strong> Users cannot search for, follow, or contact
+        other users, because there are no other users to contact.</li>
+    <li><strong>Displayed content is limited to official public records.</strong> The app
+        shows crime incident records published by the Atlanta Police Department through the
+        City of Atlanta&rsquo;s open data service, retrieved read-only. No other content
+        source is displayed.</li>
+    <li><strong>No advertising or third-party tracking.</strong> No ad networks or
+        advertising content are served, so no third-party creative can introduce CSAE
+        material.</li>
+  </ul>
+  <p>These design choices are deliberate and are reviewed before every release. If a future
+  release ever introduces accounts, messaging, uploads, or any other user-generated content,
+  these standards will be updated first, and proportionate safeguards &mdash; including
+  content moderation, CSAM hash matching, and reporting flows &mdash; will be implemented
+  before that feature ships.</p>
+
+  <h2>5. How to report a child safety concern</h2>
+
+  <div class="callout urgent">
+    <p><strong>If a child is in immediate danger, call 911</strong> (or your local emergency
+    number) first. Do not wait for a response from us.</p>
+  </div>
+
+  <p>Anyone may report suspected CSAE involving this app, this website, or the developer.
+  Reports may be made anonymously, and no account is required.</p>
+
+  <h3>From the app</h3>
+  <p>Tap <strong>Child Safety</strong> in the app to reach this page and its reporting
+  address. A report of suspected child sexual abuse or exploitation can be sent from the app
+  in one step, with no account and no login required.</p>
+
+  <h3>By email</h3>
+  <p>Write to <a href="mailto:fotocellar@gmail.com?subject=Child%20safety%20report%20%E2%80%94%20ATL%20Crime%20Dashboard">fotocellar@gmail.com</a>
+  with the subject line &ldquo;Child safety report&rdquo;. Where you can, include what you
+  saw, where you saw it, and the date and time. <strong>Please do not attach or forward
+  suspected CSAM</strong> &mdash; describe it instead. Forwarding such material may itself be
+  unlawful; report the material directly to NCMEC using the links below.</p>
+
+  <h3>Directly to the authorities</h3>
+  <ul>
+    <li><strong>NCMEC CyberTipline</strong> &mdash;
+        <a href="https://report.cybertip.org/">report.cybertip.org</a> or 1-800-843-5678
+        (United States).</li>
+    <li><strong>Take It Down</strong> &mdash;
+        <a href="https://takeitdown.ncmec.org/">takeitdown.ncmec.org</a>, free help for
+        removing intimate images of a minor from participating platforms.</li>
+    <li><strong>Internet Watch Foundation</strong> &mdash;
+        <a href="https://report.iwf.org.uk/">report.iwf.org.uk</a> (United Kingdom and
+        international).</li>
+    <li>Your local police department or national child protection hotline.</li>
+  </ul>
+
+  <h2>6. How we respond to reports</h2>
+  <p>Every report received through any of the channels above is reviewed by the designated
+  point of contact named in section 8. Our commitments:</p>
+  <ul>
+    <li><strong>Acknowledgement</strong> within 3 business days, and the same day where the
+        report indicates a child may be at risk of imminent harm.</li>
+    <li><strong>Removal</strong> of any violating content within any service we control, as
+        soon as it is identified and in any case within 24 hours of confirmation.</li>
+    <li><strong>Preservation</strong> of the relevant records and account data as required by
+        law, and no deletion of material that law enforcement may need.</li>
+    <li><strong>Reporting to NCMEC.</strong> Apparent child sexual abuse material discovered
+        by us or reported to us is reported to the NCMEC CyberTipline as required by
+        18 U.S.C. &sect; 2258A, and to the corresponding authority in other jurisdictions
+        where applicable.</li>
+    <li><strong>Enforcement</strong> against the responsible party, including permanent
+        termination of access to any service we control.</li>
+    <li><strong>Cooperation</strong> with law enforcement and with lawful requests relating to
+        a child safety investigation.</li>
+  </ul>
+  <p>We do not judge a report by whether the reporter used the &ldquo;right&rdquo; channel or
+  gave their name. A credible report is acted on however it arrives.</p>
+
+  <h2>7. Legal compliance</h2>
+  <p>ATL Crime Dashboard complies with applicable child safety laws and platform
+  requirements, including:</p>
+  <ul>
+    <li>United States federal law on child sexual abuse material and reporting, including
+        18 U.S.C. &sect;&sect; 2251, 2252, 2252A and the reporting duty at 18 U.S.C.
+        &sect; 2258A.</li>
+    <li>The Children&rsquo;s Online Privacy Protection Act (COPPA). The app collects no
+        personal information from any user, including children under 13; see our
+        <a href="privacy.html">Privacy Policy</a>.</li>
+    <li>Google Play&rsquo;s
+        <a href="https://support.google.com/googleplay/android-developer/answer/14747720">Child
+        Safety Standards</a> and Child Endangerment policies, and Apple&rsquo;s App Store
+        Review Guidelines on objectionable content and child safety.</li>
+    <li>Applicable child protection law in other jurisdictions where the app is available,
+        including the UK Online Safety Act and the EU Digital Services Act, to the extent
+        they apply to a service of this kind.</li>
+  </ul>
+
+  <h2>8. Designated point of contact</h2>
+  <p>The following individual is designated as the point of contact for child safety and
+  CSAM matters, and is available to discuss our compliance with these standards, including
+  with Google, Apple, NCMEC, and law enforcement:</p>
+  <dl class="meta">
+    <dt>Name</dt>
+    <dd>[FULL NAME &mdash; replace before publishing]</dd>
+    <dt>Role</dt>
+    <dd>Owner and developer, ATL Crime Dashboard &mdash; Child Safety / CSAM point of
+        contact</dd>
+    <dt>Email</dt>
+    <dd><a href="mailto:fotocellar@gmail.com">fotocellar@gmail.com</a></dd>
+    <dt>Response time</dt>
+    <dd>Within 3 business days; same day for reports of imminent risk to a child</dd>
+  </dl>
+
+  <h2>9. Review of these standards</h2>
+  <p>These standards are reviewed at least once a year, and again before any release that
+  changes what users can do in the app &mdash; in particular any release that would introduce
+  accounts, messaging, uploads, or user-generated content. Revisions are published on this
+  page with an updated effective date.</p>
+
+  <h2>10. Contact</h2>
+  <p>General questions about these standards can be sent to
+  <a href="mailto:fotocellar@gmail.com">fotocellar@gmail.com</a>. Child safety reports should
+  use the channels in section 5.</p>
+
+  <footer>
+    ATL Crime Dashboard is an independent application. It is not affiliated with, endorsed
+    by, or sponsored by the Atlanta Police Department or the City of Atlanta.
+    &middot; <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+</main>
+</body>
+</html>
